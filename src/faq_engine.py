@@ -137,6 +137,9 @@ def get_category(question):
     if contains_keyword(q, ["scholarship", "jvd", "rtf", "mtf", "reimbursement"]):
         return "SCHOLARSHIPS"
 
+    if contains_keyword(q, ["fee", "fees", "tuition", "payment", "cost", "installment"]):
+        return "FEES"
+
     for category, keywords in CATEGORY_KEYWORDS.items():
         if contains_keyword(q, keywords):
             return category
