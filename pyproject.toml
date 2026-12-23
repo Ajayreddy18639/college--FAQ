@@ -1,0 +1,15 @@
+[project]
+name = "college-faq-chatbot"
+version = "1.0.0"
+description = "Raghu AI - Student Helpdesk & College FAQ Chatbot for Raghu Engineering College"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[tool.vercel]
+entrypoint = "api.index:app"

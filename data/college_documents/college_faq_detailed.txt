@@ -1,0 +1,1156 @@
+
+==================================================
+RAGHU ENGINEERING COLLEGE - ADMISSIONS
+==================================================
+
+COLLEGE NAME:
+Raghu Engineering College
+
+LOCATION:
+Dakamarri, Visakhapatnam District, Andhra Pradesh.
+
+COURSES:
+The college offers undergraduate B.Tech and postgraduate M.Tech programmes.
+
+B.TECH ADMISSION:
+Students can apply through the Andhra Pradesh EAPCET counselling process under the applicable admission rules.
+
+CATEGORY A ADMISSION:
+Category A seats are filled through the government counselling process based on eligibility, rank, reservation and seat availability.
+
+CATEGORY B ADMISSION:
+Category B seats are management quota seats. Admission is subject to the applicable rules, eligibility and college seat availability.
+
+LATERAL ENTRY:
+Eligible diploma holders can apply for direct second-year B.Tech admission through AP ECET counselling.
+
+M.TECH ADMISSION:
+Eligible candidates can apply through the applicable PGECET or GATE admission process, subject to course requirements and seat availability.
+
+REQUIRED DOCUMENTS:
+1. SSC marks memo.
+2. Intermediate marks memo.
+3. EAPCET or ECET rank card, where applicable.
+4. Transfer certificate.
+5. Study certificates.
+6. Aadhaar card.
+7. Caste certificate, if applicable.
+8. Income certificate, if applicable.
+9. Passport-size photographs.
+10. Other documents requested during counselling.
+
+ADMISSION QUESTIONS:
+How can I join Raghu Engineering College?
+What is Category A admission?
+What is Category B admission?
+Can I join through management quota?
+Can diploma students join B.Tech directly in second year?
+What documents are required for admission?
+
+IMPORTANT:
+Admission eligibility, counselling dates, seat availability and
+document requirements may change every academic year.
+Students should verify current details with the college
+admission office and official counselling authorities.
+==================================================
+END OF ADMISSIONS
+==================================================
+==================================================
+RAGHU ENGINEERING COLLEGE - FEES AND SCHOLARSHIPS
+==================================================
+
+1. B.TECH CATEGORY A FEES
+
+Category A means Convenor Quota admission through AP EAPCET counselling.
+
+Published annual tuition fee:
+All listed B.Tech branches: Rs. 80,800 per year.
+
+2. B.TECH CATEGORY B FEES
+
+Category B means Management Quota admission.
+
+Published annual tuition fees:
+
+CSE: Rs. 2,00,000
+CSE Artificial Intelligence and Machine Learning: Rs. 2,00,000
+CSE Data Science: Rs. 2,00,000
+CSE Cyber Security: Rs. 1,80,000
+CSE Internet of Things: Rs. 1,80,000
+Electronics and Communication Engineering: Rs. 1,50,000
+Electrical and Electronics Engineering: Rs. 1,00,000
+Mechanical Engineering: Rs. 1,00,000
+Civil Engineering: Rs. 1,00,000
+
+IMPORTANT:
+These are published tuition fees per year, not necessarily
+the complete amount payable by a student.
+Other charges may apply. Confirm the current fee with
+the college admission office before making payment.
+
+3. WHAT IS JVD?
+
+JVD refers to the Jagananna Vidya Deevena scheme,
+which is associated with tuition fee reimbursement (RTF)
+under Andhra Pradesh post-matric scholarship arrangements.
+
+For eligible students, the approved fee reimbursement
+is credited to the college account according to government
+rules and applicable fee limits.
+
+4. WHAT IS RTF?
+
+RTF means Reimbursement of Tuition Fee.
+It covers approved eligible college fees according to
+government rules and the fee fixed by competent authorities.
+
+5. WHAT IS MTF?
+
+MTF means Maintenance Fee.
+For eligible degree and higher-course students, the
+published scheme information provides Rs. 20,000 per year
+for food and hostel-related expenses.
+
+The amount and release depend on current government rules
+and eligibility.
+
+6. WHO CAN GET FEE REIMBURSEMENT?
+
+Students must satisfy the applicable Andhra Pradesh
+post-matric scholarship rules.
+
+Eligibility can depend on:
+- Caste or eligible community category.
+- Family annual income.
+- Parent or family employment status.
+- Land and property ownership.
+- Vehicle ownership.
+- Income-tax status.
+- Attendance requirements.
+- Admission quota and course eligibility.
+
+7. ARE STUDENTS WITH GOVERNMENT EMPLOYEE PARENTS ELIGIBLE?
+
+Under the published Andhra Pradesh scholarship eligibility
+conditions, families with a government employee or
+government pensioner are generally not eligible.
+
+An exception is mentioned for eligible sanitary workers.
+Students must confirm their individual eligibility with
+the college scholarship section or the government
+scholarship authority.
+
+8. CAN CATEGORY B STUDENTS GET JVD?
+
+Students admitted under Management Quota or Spot Quota
+are listed as ineligible under the published scheme rules.
+
+Students should verify the current rules before admission.
+
+9. WHAT IF A STUDENT DOES NOT GET JVD?
+
+A student who is not eligible for fee reimbursement
+must pay the applicable college fees according to the
+admission category and college rules.
+
+The exact payable amount should be confirmed with
+the college accounts or admission office.
+
+10. RAGHU COLLEGE SCHOLARSHIPS
+
+The college website publishes the following scholarship
+information:
+
+- AP EAPCET rank below 3000: 100% scholarship.
+- AP EAPCET rank from 3000 to 5000: 50% scholarship.
+- Students eligible for Andhra Pradesh government
+  fee reimbursement: 100% scholarship as published
+  by the college.
+
+Students must confirm the conditions, eligible seats,
+and applicable fee coverage with the college.
+
+11. COMMON FEE QUESTIONS
+
+How much is CSE Category A fee?
+How much is CSE Category B fee?
+What is the CSE fee without JVD?
+What is the fee for a JVD eligible student?
+Can a student with a government employee father get JVD?
+Can a student with a government employee mother get JVD?
+What is JVD?
+What is RTF?
+What is MTF?
+How much MTF is given to engineering students?
+Can management quota students get fee reimbursement?
+What happens if I am not eligible for JVD?
+What scholarships does Raghu Engineering College provide?
+What is the EAPCET rank scholarship?
+
+IMPORTANT:
+Scholarship eligibility and fee amounts can change.
+Always verify the latest rules with the college and
+official Andhra Pradesh scholarship authorities.
+
+==================================================
+END OF FEES AND SCHOLARSHIPS
+==================================================
+==================================================
+RAGHU ENGINEERING COLLEGE - DEPARTMENTS AND COURSES
+==================================================
+
+1. B.TECH DEPARTMENTS
+
+Raghu Engineering College offers the following
+undergraduate engineering programmes.
+
+A. COMPUTER SCIENCE AND ENGINEERING (CSE)
+
+Duration: 4 years.
+
+Main areas of study:
+- Programming languages
+- Data Structures and Algorithms
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering
+- Web Development
+- Artificial Intelligence basics
+
+Career opportunities:
+- Software Developer
+- Software Engineer
+- Web Developer
+- Backend Developer
+- Application Developer
+- Software Tester
+
+B. CSE - ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING
+
+Duration: 4 years.
+
+Main areas of study:
+- Python Programming
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Data Science
+- Neural Networks
+- Computer Vision
+
+Career opportunities:
+- AI Engineer
+- Machine Learning Engineer
+- Data Scientist
+- AI Application Developer
+
+C. CSE - DATA SCIENCE
+
+Duration: 4 years.
+
+Main areas of study:
+- Python Programming
+- Statistics
+- Mathematics
+- Data Analysis
+- Database Management
+- Machine Learning
+- Data Visualisation
+- Big Data concepts
+
+Career opportunities:
+- Data Analyst
+- Data Scientist
+- Business Intelligence Analyst
+- Data Engineer
+
+D. CSE - CYBER SECURITY
+
+Duration: 4 years.
+
+Main areas of study:
+- Computer Networks
+- Network Security
+- Cryptography
+- Ethical Hacking concepts
+- Information Security
+- Operating Systems
+- Digital Forensics
+
+Career opportunities:
+- Cyber Security Analyst
+- Security Engineer
+- Network Security Engineer
+- Information Security Analyst
+
+E. CSE - INTERNET OF THINGS (IoT)
+
+Duration: 4 years.
+
+Main areas of study:
+- Programming
+- Embedded Systems
+- Sensors
+- Microcontrollers
+- Internet of Things
+- Wireless Communication
+- Cloud Computing
+
+Career opportunities:
+- IoT Developer
+- Embedded Systems Engineer
+- IoT Solutions Engineer
+- Hardware and Software Integration Engineer
+
+F. ELECTRONICS AND COMMUNICATION ENGINEERING (ECE)
+
+Duration: 4 years.
+
+Main areas of study:
+- Electronic Devices
+- Digital Electronics
+- Communication Systems
+- Signals and Systems
+- Microprocessors
+- VLSI Design
+- Embedded Systems
+
+Career opportunities:
+- Electronics Engineer
+- VLSI Engineer
+- Embedded Systems Engineer
+- Communication Engineer
+- Software Developer
+
+G. ELECTRICAL AND ELECTRONICS ENGINEERING (EEE)
+
+Duration: 4 years.
+
+Main areas of study:
+- Electrical Machines
+- Power Systems
+- Power Electronics
+- Control Systems
+- Electrical Circuits
+- Renewable Energy
+- Electrical Measurements
+
+Career opportunities:
+- Electrical Engineer
+- Power Systems Engineer
+- Electrical Design Engineer
+- Maintenance Engineer
+
+H. MECHANICAL ENGINEERING
+
+Duration: 4 years.
+
+Main areas of study:
+- Engineering Mechanics
+- Thermodynamics
+- Manufacturing Technology
+- Machine Design
+- CAD and CAM
+- Fluid Mechanics
+- Industrial Engineering
+
+Career opportunities:
+- Mechanical Design Engineer
+- Production Engineer
+- Manufacturing Engineer
+- Quality Engineer
+
+I. CIVIL ENGINEERING
+
+Duration: 4 years.
+
+Main areas of study:
+- Structural Engineering
+- Building Materials
+- Surveying
+- Geotechnical Engineering
+- Transportation Engineering
+- Environmental Engineering
+- Construction Management
+
+Career opportunities:
+- Civil Engineer
+- Structural Engineer
+- Site Engineer
+- Construction Engineer
+- Quantity Surveyor
+
+2. POSTGRADUATE COURSES (M.TECH)
+
+The college lists the following M.Tech specialisations:
+
+1. Computer Science and Engineering
+2. Power Electronics
+3. Embedded Systems and VLSI
+4. Machine Design
+5. CAD CAM
+6. Embedded Systems
+
+Duration: 2 years.
+
+3. B.TECH COURSE DURATION
+
+Normal duration: 4 academic years.
+Total semesters: 8.
+Students study technical subjects, practical laboratories,
+projects, internships and other required courses.
+
+4. LATERAL ENTRY
+
+Eligible diploma students can apply for direct second-year
+B.Tech admission through the applicable AP ECET process.
+
+5. WHICH BRANCH IS BEST FOR SOFTWARE JOBS?
+
+CSE and its specialisations provide a direct pathway
+towards software-related careers.
+
+ECE and EEE students can also pursue software careers
+by developing programming, DSA and software development
+skills.
+
+6. WHICH BRANCH IS BEST FOR AI?
+
+CSE AIML and CSE Data Science are directly related
+to artificial intelligence and data-focused subjects.
+CSE students can also learn AI through electives,
+projects and additional training.
+
+7. COMMON DEPARTMENT QUESTIONS
+
+What departments are available in Raghu College?
+How many B.Tech branches are available?
+Does Raghu College offer CSE?
+Does Raghu College offer Artificial Intelligence?
+Does Raghu College offer Data Science?
+Does Raghu College offer Cyber Security?
+Does Raghu College offer IoT?
+Does Raghu College offer ECE?
+Does Raghu College offer EEE?
+Does Raghu College offer Mechanical Engineering?
+Does Raghu College offer Civil Engineering?
+What is the duration of B.Tech?
+How many semesters are there in B.Tech?
+What M.Tech courses are available?
+Can diploma students join directly in second year?
+Which branch is suitable for software jobs?
+Which branch is related to artificial intelligence?
+
+IMPORTANT:
+Course availability, approved intake and curriculum can
+change. Students should check the latest official college
+website and academic regulations for confirmation.
+
+==================================================
+END OF DEPARTMENTS AND COURSES
+==================================================
+==================================================
+RAGHU ENGINEERING COLLEGE - EXAMINATIONS AND ACADEMICS
+==================================================
+
+1. B.TECH ACADEMIC STRUCTURE
+
+B.Tech duration: 4 years.
+Total semesters: 8.
+Each academic year normally contains two semesters.
+
+Students complete:
+- Theory subjects.
+- Laboratory subjects.
+- Internal assessments.
+- Semester-end examinations.
+- Assignments and practical work.
+- Projects and internships as prescribed.
+
+2. R23 ACADEMIC REGULATION
+
+The R23 regulation applies to students admitted under
+the applicable 2023 regulation.
+
+The B.Tech programme follows a credit-based academic
+system. Students must earn the required credits to
+complete their degree.
+
+The exact subject structure, credits and examination
+rules depend on the applicable regulation and batch.
+
+3. ATTENDANCE
+
+Students are expected to attend classes and laboratory
+sessions regularly.
+
+Attendance is important for examination eligibility.
+
+The minimum attendance requirement and any permitted
+condonation must be checked in the applicable academic
+regulation and current college examination notices.
+
+4. INTERNAL ASSESSMENT
+
+Internal assessment may include:
+- Mid examinations.
+- Assignments.
+- Quizzes.
+- Laboratory assessments.
+- Other assessments prescribed by the department.
+
+Internal marks contribute to the final subject result
+according to the applicable regulation.
+
+5. SEMESTER-END EXAMINATIONS
+
+Semester-end examinations are conducted after the
+completion of the prescribed academic schedule.
+
+Students must satisfy the examination eligibility
+requirements before appearing.
+
+6. LABORATORY EXAMINATIONS
+
+Laboratory subjects may include:
+- Practical experiments.
+- Record submission.
+- Practical evaluation.
+- Viva voce.
+- Laboratory examination.
+
+7. BACKLOG SUBJECTS
+
+A backlog means a subject that a student has not passed.
+
+Students who fail a subject may need to appear again
+in the applicable supplementary or regular examination.
+
+The number of attempts and examination procedure depend
+on the applicable academic regulation.
+
+8. SUPPLEMENTARY EXAMINATIONS
+
+Supplementary examinations provide eligible students
+an opportunity to clear failed subjects.
+
+Students should check the examination notification
+for registration dates, fees and examination timetable.
+
+9. RESULTS AND MARKS
+
+Examination results are announced through the official
+college or university examination channels.
+
+Students should use the prescribed hall-ticket or
+registration details to access their results.
+
+10. GRADE AND CGPA
+
+Students receive grades according to the applicable
+academic regulation.
+
+CGPA represents the cumulative academic performance
+across completed semesters.
+
+The grade points, credit calculations and pass criteria
+must be checked in the applicable regulation.
+
+11. HALL TICKET
+
+Students must follow the college examination instructions
+for hall-ticket collection or downloading.
+
+Students should check their name, registration number,
+subjects and examination centre details.
+
+12. COMMON ACADEMIC QUESTIONS
+
+How many years is B.Tech?
+How many semesters are there in B.Tech?
+What is R23 regulation?
+What is a credit system?
+What is the attendance requirement?
+How are internal marks calculated?
+What is a semester-end examination?
+What is a laboratory examination?
+What is a backlog?
+How can I clear a backlog?
+What is a supplementary examination?
+How can I check my results?
+What is CGPA?
+How can I get my hall ticket?
+
+IMPORTANT:
+Attendance rules, examination schedules, pass marks,
+internal assessment weightage and credit requirements
+must be verified using the academic regulation applicable
+to the student's admission batch.
+
+==================================================
+END OF EXAMINATIONS AND ACADEMICS
+==================================================
+==================================================
+RAGHU ENGINEERING COLLEGE - PLACEMENTS AND CAREERS
+==================================================
+
+1. PLACEMENT CELL
+
+Raghu Engineering College has a Training and Placement
+Cell that supports students in preparing for employment.
+
+The placement process may include:
+- Aptitude training.
+- Technical training.
+- Communication skills.
+- Soft skills development.
+- Mock interviews.
+- Group discussions.
+- Coding practice.
+- Campus recruitment drives.
+
+2. PLACEMENT PROCESS
+
+A typical campus placement process includes:
+
+1. Company registration.
+2. Student eligibility verification.
+3. Pre-placement presentation.
+4. Online aptitude test.
+5. Technical assessment.
+6. Coding test, where applicable.
+7. Technical interview.
+8. HR interview.
+9. Final selection.
+
+The exact process depends on the recruiting company.
+
+3. COMPANIES AND RECRUITERS
+
+Students may receive placement opportunities from
+companies recruiting for software, IT services,
+engineering and other professional roles.
+
+Recruiting companies and available positions change
+from year to year.
+
+Students should check the latest official placement
+announcements for the current recruiter list.
+
+4. SOFTWARE PLACEMENT PREPARATION
+
+Students interested in software jobs should develop:
+
+- Python or Java programming.
+- C programming fundamentals.
+- Data Structures and Algorithms.
+- Problem-solving skills.
+- Database Management Systems.
+- SQL.
+- Operating Systems.
+- Computer Networks.
+- Object-Oriented Programming.
+- Software development projects.
+- Communication skills.
+
+5. AI AND DATA SCIENCE CAREERS
+
+Students interested in AI and Data Science can prepare
+by learning:
+
+- Python.
+- Mathematics and Statistics.
+- Data Analysis.
+- Machine Learning.
+- Deep Learning.
+- SQL.
+- Data Visualisation.
+- Real-world projects.
+
+Possible job roles:
+- AI Engineer.
+- Machine Learning Engineer.
+- Data Analyst.
+- Data Scientist.
+- Data Engineer.
+
+6. ECE AND CORE ENGINEERING PLACEMENTS
+
+ECE students can prepare for:
+- Electronics companies.
+- Semiconductor companies.
+- VLSI-related roles.
+- Embedded systems roles.
+- Communication engineering roles.
+- Software and IT jobs.
+
+EEE students can prepare for:
+- Electrical engineering roles.
+- Power systems.
+- Electrical design.
+- Power electronics.
+- Renewable energy.
+- Software and IT jobs.
+
+7. MECHANICAL AND CIVIL CAREERS
+
+Mechanical students can prepare for:
+- Manufacturing.
+- Production.
+- Design engineering.
+- Quality control.
+- Automobile industries.
+
+Civil students can prepare for:
+- Construction.
+- Structural design.
+- Site engineering.
+- Infrastructure projects.
+- Quantity surveying.
+
+8. HIGHER STUDIES
+
+Students can also consider:
+- M.Tech.
+- GATE examination.
+- MBA.
+- MS abroad.
+- Government recruitment examinations.
+- Research and development.
+
+9. INTERNSHIPS AND PROJECTS
+
+Students should participate in internships and practical
+projects to gain industry experience.
+
+Projects can help students demonstrate technical skills
+during placement interviews.
+
+10. PLACEMENT STATISTICS
+
+Placement numbers, highest packages, average packages,
+company names and eligible student counts may change
+every academic year.
+
+Students should refer to the latest official placement
+report for verified statistics.
+
+A placement record does not guarantee a job or a
+particular salary for every student.
+
+11. COMMON PLACEMENT QUESTIONS
+
+Does Raghu Engineering College provide placements?
+Which companies visit Raghu College?
+What is the highest package?
+What is the average package?
+What is the placement percentage?
+Does CSE have good placement opportunities?
+Can ECE students get software jobs?
+How can I prepare for campus placements?
+Does the college provide aptitude training?
+Does the college provide coding training?
+Are internships available?
+Can students prepare for GATE?
+What skills are needed for software placements?
+
+IMPORTANT:
+Placement statistics and recruiter lists should be
+verified from the latest official college placement
+report and placement cell announcements.
+
+==================================================
+END OF PLACEMENTS AND CAREERS
+==================================================
+==================================================
+RAGHU ENGINEERING COLLEGE - HOSTEL FACILITIES
+==================================================
+
+1. HOSTEL ACCOMMODATION
+
+Raghu Engineering College provides hostel accommodation
+for students who need to stay near the campus.
+
+Separate accommodation facilities are provided for
+boys and girls, subject to availability.
+
+2. BOYS HOSTEL
+
+The boys hostel provides accommodation for male students.
+
+Students should contact the hostel administration to
+know about room availability, room types and fees.
+
+3. GIRLS HOSTEL
+
+The girls hostel provides accommodation for female students.
+
+Students should contact the hostel administration to
+know about room availability, room types and fees.
+
+4. HOSTEL FACILITIES
+
+Hostel facilities may include:
+- Student accommodation.
+- Beds and basic furniture.
+- Drinking water.
+- Electricity.
+- Washroom facilities.
+- Study areas.
+- Common areas.
+- Security arrangements.
+- Mess facilities.
+
+Availability of individual facilities should be
+confirmed with the hostel administration.
+
+5. HOSTEL FOOD AND MESS
+
+Hostel students can enquire about mess arrangements,
+food timings, menu and monthly charges.
+
+Food arrangements and charges should be confirmed
+directly with the hostel office.
+
+6. HOSTEL FEES
+
+Hostel fees may depend on:
+- Boys or girls hostel.
+- Room type.
+- Accommodation facilities.
+- Mess charges.
+- Other applicable charges.
+
+The exact current hostel fee should be obtained from
+the college hostel administration.
+
+7. HOSTEL ADMISSION
+
+Students who require hostel accommodation should
+contact the hostel office after admission.
+
+Room allotment depends on availability and college rules.
+
+8. HOSTEL RULES
+
+Hostel residents must follow the rules prescribed by
+the college hostel administration.
+
+Rules may cover:
+- Entry and exit timings.
+- Visitors.
+- Attendance.
+- Discipline.
+- Room maintenance.
+- Food and mess arrangements.
+- Safety and security.
+
+9. DAY SCHOLARS
+
+Students who live outside the hostel can attend college
+as day scholars, subject to college arrangements.
+
+Students can enquire about college transportation
+facilities if they travel from home.
+
+10. COMMON HOSTEL QUESTIONS
+
+Does Raghu College have a boys hostel?
+Does Raghu College have a girls hostel?
+Are separate hostels available for boys and girls?
+What are the hostel fees?
+Is food included in hostel fees?
+What food is available in the hostel?
+Are rooms shared or individual?
+How can I get hostel accommodation?
+Is hostel accommodation compulsory?
+Can day scholars attend college?
+What are the hostel timings?
+Is drinking water available?
+Are security facilities available?
+
+IMPORTANT:
+Room availability, hostel fees, food arrangements,
+facilities and rules can change. Contact the college
+hostel administration for the latest information.
+
+==================================================
+END OF HOSTEL FACILITIES
+==================================================
+==================================================
+RAGHU ENGINEERING COLLEGE - TRANSPORT FACILITIES
+==================================================
+
+1. COLLEGE TRANSPORT
+
+Raghu Engineering College provides transportation
+facilities for students and staff.
+
+College buses operate on designated routes connecting
+the campus with different surrounding areas.
+
+2. BUS ROUTES
+
+Students can enquire about transportation from areas
+such as:
+- Visakhapatnam.
+- Madhurawada.
+- Anandapuram.
+- Tagarapuvalasa.
+- Bheemunipatnam.
+- Vizianagaram.
+- Other surrounding locations.
+
+Actual routes and stops depend on the current
+college transportation schedule.
+
+3. BUS TIMINGS
+
+Bus departure and arrival timings depend on the route
+and college timetable.
+
+Students should contact the transport department
+for their route-specific timings.
+
+4. BUS FEES
+
+Bus fees may depend on:
+- Student pickup location.
+- Distance from the college.
+- Assigned bus route.
+- Applicable transport charges.
+
+Students should confirm the current annual or
+semester transport fee with the transport department.
+
+5. BUS REGISTRATION
+
+Students who want to use college transportation
+should contact the transport department.
+
+Bus allocation depends on route availability,
+seat availability and college rules.
+
+6. TRANSPORT SAFETY
+
+Students must follow the instructions given by
+the transport department and bus staff.
+
+Students should use their assigned bus and pickup
+location according to college rules.
+
+7. DAY SCHOLAR TRANSPORT
+
+Day scholars can enquire about available bus routes
+from their residential areas.
+
+Students should check whether a bus stop is available
+near their location before registering.
+
+8. COMMON TRANSPORT QUESTIONS
+
+Does Raghu College provide bus facilities?
+Are college buses available from Vizag?
+Are buses available from Madhurawada?
+Are buses available from Anandapuram?
+Are buses available from Tagarapuvalasa?
+Are buses available from Bheemunipatnam?
+Are buses available from Vizianagaram?
+What are the college bus fees?
+What are the bus timings?
+How can I register for a college bus?
+Can day scholars use college buses?
+How can I find my bus route?
+Is there a bus stop near my location?
+
+IMPORTANT:
+Bus routes, pickup points, timings, seat availability
+and fees may change. Confirm the latest details with
+the college transport department.
+
+==================================================
+END OF TRANSPORT FACILITIES
+==================================================
+==================================================
+RAGHU ENGINEERING COLLEGE - FACULTY AND CAMPUS FACILITIES
+==================================================
+
+1. FACULTY
+
+Raghu Engineering College has teaching faculty across
+its engineering departments.
+
+Faculty members support students through:
+- Classroom teaching.
+- Laboratory sessions.
+- Academic guidance.
+- Project guidance.
+- Technical activities.
+- Research activities.
+
+2. DEPARTMENT FACULTY
+
+Faculty members are associated with departments such as:
+- Computer Science and Engineering.
+- CSE Artificial Intelligence and Machine Learning.
+- CSE Data Science.
+- CSE Cyber Security.
+- CSE Internet of Things.
+- Electronics and Communication Engineering.
+- Electrical and Electronics Engineering.
+- Mechanical Engineering.
+- Civil Engineering.
+
+3. CLASSROOM FACILITIES
+
+The campus provides classroom facilities for academic
+teaching and student learning.
+
+Students should contact their department for details
+about classroom allocation and academic schedules.
+
+4. LABORATORY FACILITIES
+
+Engineering students use laboratories for practical
+learning and technical experiments.
+
+Laboratory facilities are associated with the
+requirements of individual engineering departments.
+
+5. LIBRARY
+
+Students can use the college library for academic
+learning and reference materials.
+
+Library services may include:
+- Textbooks.
+- Reference books.
+- Academic journals.
+- Study materials.
+- Reading facilities.
+
+Students must follow the library rules for borrowing
+and returning books.
+
+6. COMPUTER FACILITIES
+
+Computer facilities support programming, practical
+sessions, software learning and academic projects.
+
+Students should contact their department for
+laboratory schedules and access rules.
+
+7. INTERNET AND DIGITAL LEARNING
+
+Students can enquire about internet access and
+digital learning facilities available on campus.
+
+Availability and access rules may depend on
+college policies.
+
+8. SPORTS AND EXTRA-CURRICULAR ACTIVITIES
+
+Students can participate in sports and other
+extra-curricular activities according to college
+arrangements.
+
+Activities may include:
+- Cricket.
+- Volleyball.
+- Badminton.
+- Football.
+- Indoor games.
+- Cultural activities.
+- Technical events.
+
+9. AUDITORIUM AND EVENTS
+
+College events may include:
+- Technical workshops.
+- Seminars.
+- Guest lectures.
+- Cultural programmes.
+- Student activities.
+- Department events.
+
+10. STUDENT SUPPORT
+
+Students can contact the appropriate college office
+for assistance with:
+- Academic information.
+- Examination matters.
+- Fee-related questions.
+- Scholarship enquiries.
+- Hostel accommodation.
+- Transportation.
+- Placement training.
+
+11. CAMPUS LOCATION
+
+College name: Raghu Engineering College.
+
+Location: Dakamarri, Visakhapatnam District,
+Andhra Pradesh.
+
+12. COMMON CAMPUS QUESTIONS
+
+Where is Raghu Engineering College located?
+Does the college have a library?
+Are computer laboratories available?
+Are engineering laboratories available?
+Does the college have sports facilities?
+Are technical events conducted?
+Are workshops conducted?
+Does the college provide internet facilities?
+How can students contact faculty members?
+What student support facilities are available?
+
+IMPORTANT:
+Specific faculty details, laboratory equipment,
+facility availability and college policies should be
+confirmed through the respective college departments.
+
+==================================================
+END OF FACULTY AND CAMPUS FACILITIES
+==================================================
+==================================================
+VIZIANAGARAM BUS FEE STRUCTURE
+ACADEMIC YEAR 2025-26
+==================================================
+
+K.L. Puram / Vizianagaram Local up to Phoolbagh:
+Rs. 23,000 per year.
+
+Nellimarla:
+Rs. 29,000 per year.
+
+Gajapathinagaram / Bondapalli / Gotlam:
+Rs. 33,000 per year.
+
+Bobbili / Saluru:
+Rs. 39,000 per year.
+
+S.Kota:
+Rs. 37,000 per year.
+
+Ayyannapeta:
+Rs. 24,000 per year.
+
+COMMON QUESTIONS:
+
+What is the bus fee from Vizianagaram?
+What is the bus fee from K.L. Puram?
+What is the bus fee from Nellimarla?
+What is the bus fee from Bobbili?
+What is the bus fee from Saluru?
+What is the bus fee from Gajapathinagaram?
+
+IMPORTANT:
+These are published 2025-26 first-year rates.
+Confirm the latest academic-year fee with the
+college transport department before payment.
+
+==================================================
+END OF VIZIANAGARAM BUS FEES
+==================================================

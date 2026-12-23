@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raghu AI | Student Helpdesk</title>
+  <meta name="description" content="AI-powered student helpdesk chatbot for Raghu Engineering College, Dakamarri, Visakhapatnam." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Backdrop (mobile) -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-icon">🎓</span>
+          <div>
+            <h1>Raghu AI</h1>
+            <p class="brand-sub">YOUR COLLEGE AI ASSISTANT</p>
+          </div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Close sidebar">✕</button>
+      </div>
+
+      <button id="newChatBtn" class="btn-new-chat">
+        <span>＋</span> New Chat
+      </button>
+
+      <div class="sidebar-search">
+        <label for="historySearch" class="sr-only">Search conversations</label>
+        <input id="historySearch" type="text" placeholder="🔍 Search conversations..." autocomplete="off" />
+      </div>
+
+      <div class="sidebar-section-label">Your Chats</div>
+      <nav id="historyList" class="history-list" aria-label="Chat history"></nav>
+
+      <div class="sidebar-footer">
+        <div id="clearConfirmBox" class="confirm-box hidden">
+          <p>Delete all saved conversations?</p>
+          <div class="confirm-actions">
+            <button id="confirmClearBtn" class="btn-danger-sm">Yes, clear</button>
+            <button id="cancelClearBtn" class="btn-ghost-sm">Cancel</button>
+          </div>
+        </div>
+        <button id="clearAllBtn" class="btn-clear-all">🗑️ Clear All History</button>
+
+        <div class="college-meta">
+          <p class="college-name">Raghu Engineering College</p>
+          <p>Dakamarri, Visakhapatnam</p>
+          <p>Andhra Pradesh, India</p>
+        </div>
+
+        <div id="engineStatus" class="engine-status" title="Checking backend status...">
+          <span class="status-dot"></span>
+          <span id="engineStatusText">Checking status...</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-area">
+      <header class="topbar">
+        <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+        <div class="topbar-title">
+          <span class="topbar-badge">✨ DIGITAL COLLEGE COMPANION</span>
+          <span class="topbar-college">Raghu Engineering College</span>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <!-- Hero Section -->
+        <section class="hero-card">
+          <div class="hero-text">
+            <p class="hero-eyebrow">AI Student Helpdesk</p>
+            <h2>🎓 Raghu Engineering College</h2>
+            <p class="hero-desc">
+              Ask questions about admissions, Category A/B fees, scholarships, R23 semester-wise subjects,
+              placements, hostel, transport, and campus facilities.
+            </p>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-pill">
+              <span class="metric-value">9+</span>
+              <span class="metric-label">Departments</span>
+            </div>
+            <div class="metric-pill">
+              <span id="metricConversations" class="metric-value">0</span>
+              <span class="metric-label">Chats</span>
+            </div>
+            <div class="metric-pill">
+              <span id="metricQuestions" class="metric-value">0</span>
+              <span class="metric-label">Questions</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chat Composer -->
+        <form id="chatForm" class="composer" autocomplete="off">
+          <input
+            id="questionInput"
+            type="text"
+            maxlength="2000"
+            placeholder="Ask anything... e.g. Show CSE 3rd semester subjects"
+            aria-label="Your message"
+          />
+          <button id="sendBtn" type="submit" class="btn-send">
+            <span>Send</span> <span class="send-arrow">➤</span>
+          </button>
+        </form>
+
+        <!-- Conversation / Welcome Area -->
+        <section id="chatArea" class="chat-area" aria-live="polite"></section>
+
+        <!-- Quick Access -->
+        <section class="panel-section">
+          <h3 class="section-heading">⚡ Explore College Information</h3>
+          <div id="quickGrid" class="quick-grid"></div>
+        </section>
+
+        <!-- Suggested Questions -->
+        <section class="panel-section">
+          <h3 class="section-heading">✨ Suggested Questions</h3>
+          <div id="suggestionGrid" class="suggestion-grid"></div>
+        </section>
+
+        <footer class="footer">
+          <strong>Raghu Engineering College</strong><br />
+          AI-Powered Student Information Assistant · Designed to make college information accessible.
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

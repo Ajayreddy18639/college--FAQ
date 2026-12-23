@@ -1,0 +1,1107 @@
+
+==================================================
+RAGHU ENGINEERING COLLEGE
+R23 B.TECH SYLLABUS
+DEPARTMENT: COMPUTER SCIENCE AND ENGINEERING (CSE)
+==================================================
+
+SEMESTER 1
+
+1. Communicative English
+   Code: 23HS101 | Credits: 2
+
+2. Applied Chemistry
+   Code: 23BS104 | Credits: 3
+
+3. Linear Algebra and Calculus
+   Code: 23BS101 | Credits: 3
+
+4. Basic Electrical and Electronics Engineering
+   Code: 23ES104 | Credits: 3
+
+5. Introduction to Programming
+   Code: 23ES103 | Credits: 3
+
+6. Computer Programming Lab
+   Code: 23ES203 | Credits: 1.5
+
+7. Applied Chemistry Lab
+   Code: 23BS203 | Credits: 1
+
+8. Electrical and Electronics Engineering Workshop
+   Code: 23ES204 | Credits: 1.5
+
+9. IT Workshop
+   Code: 23ES202 | Credits: 1
+
+10. NSS/NCC/Community Service
+    Code: 23HS02 | Credits: 0.5
+
+SEMESTER 2
+
+1. Differential Equations and Vector Calculus
+   Code: 23BS102 | Credits: 3
+
+2. Engineering Physics
+   Code: 23BS103 | Credits: 3
+
+3. Data Structures
+   Code: 2305101 | Credits: 3
+
+4. Basic Civil and Mechanical Engineering
+   Code: 23ES101 | Credits: 3
+
+5. Engineering Graphics
+   Code: 23ES102 | Credits: 3
+
+6. Communicative English Lab
+   Code: 23HS201 | Credits: 1
+
+7. Engineering Physics Lab
+   Code: 23BS201 | Credits: 1
+
+8. Engineering Workshop
+   Code: 23ES201 | Credits: 1.5
+
+9. Data Structures Lab
+   Code: 2305201 | Credits: 1.5
+
+10. Health and Wellness, Yoga and Sports
+    Code: 23HS01 | Credits: 0.5
+
+SEMESTER 3
+
+1. Discrete Mathematics and Graph Theory
+   Code: 23BS110 | Credits: 3
+
+2. Universal Human Values
+   Code: 23BS115 | Credits: 3
+
+3. Digital Logic and Computer Organization
+   Code: 23ES111 | Credits: 3
+
+4. Advanced Data Structures and Algorithm Analysis
+   Code: 2305102 | Credits: 3
+
+5. Object-Oriented Programming Through Java
+   Code: 2305103 | Credits: 3
+
+6. FOSS Lab
+   Code: 23ES209 | Credits: 1
+
+7. Advanced Data Structures and Algorithm Analysis Lab
+   Code: 2305202 | Credits: 1
+
+8. Object-Oriented Programming Through Java Lab
+   Code: 2305203 | Credits: 1.5
+
+9. Python Programming
+   Code: 2305501 | Credits: 1.5
+
+SEMESTER 4
+
+1. Managerial Economics and Financial Accountancy
+   Code: 23HM101 | Credits: 2
+
+2. Probability and Statistics
+   Code: 23BS112 | Credits: 3
+
+3. Theory of Computation
+   Code: 2305104 | Credits: 3
+
+4. Database Management Systems
+   Code: 2305105 | Credits: 3
+
+5. Operating Systems
+   Code: 2305106 | Credits: 3
+
+6. R Programming
+   Code: 2305204 | Credits: 1
+
+7. Database Management Systems Lab
+   Code: 2305205 | Credits: 1.5
+
+8. Operating Systems Lab
+   Code: 2305206 | Credits: 1.5
+
+9. Applications of Python NumPy and Pandas
+   Code: 2305502 | Credits: 2
+
+10. Design Thinking and Innovation
+    Code: 20ES205 | Credits: 2
+
+SEMESTER 5
+
+1. Compiler Design
+   Code: 2305107 | Credits: 3
+
+2. Computer Networks
+   Code: 2305108 | Credits: 3
+
+3. Professional Elective I
+   Credits: 2
+
+   Options:
+   - Distributed Computing
+   - Software Engineering
+   - Advanced Operating System
+   - Artificial Intelligence
+
+4. Professional Elective II
+   Credits: 2
+
+   Options:
+   - Object-Oriented Analysis and Design
+   - Human Computer Interaction
+   - Image Processing
+   - Software Testing Methodologies
+
+5. Open Elective I
+   Credits: 3
+
+6. Compiler Design Lab
+   Code: 2305207 | Credits: 1.5
+
+7. Computer Networks Lab
+   Code: 2305208 | Credits: 1.5
+
+8. AWS Cloud Practitioner / Full Stack Frontend Development
+   Code: 2305503 | Credits: 2
+
+9. Tinkering Lab
+   Code: 23ES206 | Credits: 1
+
+10. Summer Internship
+    Code: 2305701 | Credits: 2
+
+SEMESTER 6
+
+1. Cloud Computing
+   Code: 2305109 | Credits: 3
+
+2. Machine Learning
+   Code: 2344104 | Credits: 3
+
+3. Cryptography and Network Security
+   Code: 2305110 | Credits: 3
+
+4. Professional Elective III
+   Credits: 2
+
+   Options:
+   - Web Services
+   - Internet of Things
+   - Software Project Management
+   - Data Analytics and Visualization
+
+5. Open Elective II
+   Credits: 3
+
+6. Open Elective III
+   Credits: 3
+
+7. Machine Learning Lab
+   Code: 2344204 | Credits: 1
+
+8. Cryptography and Network Security Lab
+   Code: 2305209 | Credits: 1
+
+9. Skill Enhancement Course
+   Code: 2344502 | Credits: 2
+
+10. Technical Paper Writing and IPR
+    Audit Course
+
+SEMESTER 7
+
+1. Deep Learning
+   Code: 2344106 | Credits: 3
+
+2. Mobile Computing
+   Code: 2305111 | Credits: 3
+
+3. Management Course II
+   Credits: 2
+
+4. Professional Elective IV
+   Credits: 3
+
+   Options:
+   - Blockchain Technology
+   - Ad-hoc and Sensor Networks
+   - Natural Language Processing
+   - Fundamentals of Data Science
+
+5. Professional Elective V
+   Credits: 3
+
+   Options:
+   - Augmented Reality and Virtual Reality
+   - Computer Vision
+   - Agile Methodologies
+   - Big Data Analytics
+
+6. Open Elective IV
+   Credits: 3
+
+7. Deep Learning Using Python Lab
+   Code: 2344205 | Credits: 1
+
+8. Mobile Computing Lab
+   Code: 2305210 | Credits: 1
+
+9. AWS Solutions Architect / Full Stack Development
+   Code: 2305505 | Credits: 1
+
+10. Evaluation of Industry Internship
+    Code: 2305801 | Credits: 2
+
+SEMESTER 8
+
+Full Semester Internship and Project Work
+
+Code: 2305901
+Credits: 12
+
+==================================================
+END OF CSE R23 SYLLABUS
+==================================================
+
+==================================================
+DEPARTMENT: CSM
+BRANCH: COMPUTER SCIENCE AND ENGINEERING (AI & ML)
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Engineering Physics
+3. Linear Algebra and Calculus
+4. Basic Civil and Mechanical Engineering
+5. Introduction to Programming
+6. Computer Programming Lab
+7. Engineering Physics Lab
+8. Engineering Workshop
+9. IT Workshop
+10. Health and Wellness, Yoga and Sports
+
+SEMESTER 2
+1. Differential Equations and Vector Calculus
+2. Engineering Physics
+3. Data Structures
+4. Basic Civil and Mechanical Engineering
+5. Engineering Graphics
+6. Communicative English Lab
+7. Engineering Physics Lab
+8. Engineering Workshop
+9. Data Structures Lab
+10. NSS/NCC/Scouts and Guides/Community Service
+
+SEMESTER 3
+1. Discrete Mathematics and Graph Theory
+2. Universal Human Values – Understanding Harmony
+3. Digital Logic and Computer Organization
+4. Advanced Data Structures and Algorithm Analysis
+5. Object-Oriented Programming Through Java
+6. Basic Web Design Lab
+7. Advanced Data Structures and Algorithm Analysis Lab
+8. Object-Oriented Programming Through Java Lab
+9. Python Programming
+10. Environmental Science
+
+SEMESTER 4
+1. Managerial Economics and Financial Accountancy
+2. Probability and Statistics
+3. Database Management Systems
+4. Automata and Compiler Design
+5. Principles of Artificial Intelligence
+6. Database Management Systems Lab
+7. Compiler Design Lab
+8. Principles of Artificial Intelligence Lab
+9. R Programming Fundamentals
+10. Design Thinking and Innovation
+
+SEMESTER 5
+1. Operating Systems
+2. Introduction to Machine Learning
+3. Professional Elective I
+4. Professional Elective II
+5. Open Elective I
+6. Operating Systems Lab
+7. Introduction to Machine Learning Lab
+8. Full Stack Development – Module I
+9. Tinkering Lab
+10. Summer Internship
+
+SEMESTER 6
+1. Introduction to Deep Learning
+2. Natural Language Processing
+3. Data Mining and Data Warehousing
+4. Professional Elective III
+5. Open Elective II
+6. Open Elective III
+7. Deep Learning Lab
+8. Natural Language Processing Lab
+9. Soft Skills and Corporate Readiness Lab
+10. Technical Paper Writing and IPR
+
+SEMESTER 7
+1. Computer Vision
+2. Computer Networks
+3. Management Course II
+4. Professional Elective IV
+5. Professional Elective V
+6. Open Elective IV
+7. Computer Vision Lab
+8. Computer Networks Lab
+9. Generative AI and Prompt Engineering
+10. Constitution of India
+11. Evaluation of Industry Internship
+
+SEMESTER 8
+1. Full Semester Internship and Project Work
+
+==================================================
+DEPARTMENT: CSD
+BRANCH: COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Engineering Physics
+3. Linear Algebra and Calculus
+4. Basic Civil and Mechanical Engineering
+5. Introduction to Programming
+6. Computer Programming Lab
+7. Engineering Physics Lab
+8. Engineering Workshop
+9. IT Workshop
+10. Health and Wellness, Yoga and Sports
+
+SEMESTER 2
+1. Differential Equations and Vector Calculus
+2. Data Structures
+3. Data Structures Lab
+4. Other semester subjects – verify from official CSD course structure
+
+SEMESTER 3
+1. Discrete Mathematics and Graph Theory
+2. Universal Human Values – Understanding Harmony
+3. Digital Logic and Computer Organization
+4. Advanced Data Structures and Algorithm Analysis
+5. Object-Oriented Programming Through Java
+6. Advanced Data Structures and Algorithm Analysis Lab
+7. Object-Oriented Programming Through Java Lab
+8. Other semester subjects – verify from official CSD course structure
+
+SEMESTER 4
+1. Managerial Economics and Financial Analysis
+2. Statistical Methods for Data Science
+3. Automata and Compiler Design
+4. Database Management Systems
+5. Fundamentals of Data Science
+6. Design Thinking and Innovation
+7. Other semester labs – verify from official CSD course structure
+
+SEMESTER 5
+1. Operating Systems
+2. Data Mining and Data Warehousing
+3. Professional Elective I – Software Engineering
+4. Professional Elective II – Data Wrangling in Data Science
+5. Open Elective
+6. Other semester labs – verify from official CSD course structure
+
+SEMESTER 6
+1. Machine Learning
+2. Data Visualization
+3. Big Data Analytics
+4. Professional Elective III – Data Analytics and related electives
+5. Open Electives
+6. Other semester labs – verify from official CSD course structure
+
+SEMESTER 7
+1. Advanced CSD subjects – verify from official CSD course structure
+2. Professional Electives
+3. Open Elective
+4. Labs and internship evaluation – verify from official CSD course structure
+
+SEMESTER 8
+1. Full Semester Internship and Project Work
+==================================================
+END OF CSD
+==================================================
+
+==================================================
+DEPARTMENT: CSC
+BRANCH: COMPUTER SCIENCE AND ENGINEERING (CYBER SECURITY)
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Applied Chemistry
+3. Linear Algebra and Calculus
+4. Basic Electrical and Electronics Engineering
+5. Introduction to Programming
+6. Computer Programming Lab
+7. Applied Chemistry Lab
+8. Electrical and Electronics Engineering Workshop
+9. IT Workshop
+10. NSS / NCC / Scouts and Guides / Community Service
+
+SEMESTER 2
+1. Differential Equations and Vector Calculus
+2. Engineering Physics
+3. Data Structures
+4. Basic Civil and Mechanical Engineering
+5. Engineering Graphics
+6. Communicative English Lab
+7. Engineering Physics Lab
+8. Engineering Workshop
+9. Data Structures Lab
+10. Health and Wellness, Yoga and Sports
+
+SEMESTER 3
+1. Discrete Mathematics and Graph Theory
+2. Universal Human Values – Understanding Harmony
+3. Digital Logic and Computer Organization
+4. Advanced Data Structures and Algorithm Analysis
+5. Object-Oriented Programming Through Java
+6. FOSS Lab
+7. Advanced Data Structures and Algorithm Analysis Lab
+8. Object-Oriented Programming Through Java Lab
+9. Python Programming
+
+SEMESTER 4
+1. Subjects to be verified from the official CSC AR23 semester structure.
+
+SEMESTER 5
+1. Introduction to Cyber Security
+2. Database Management Systems
+3. Professional Elective I
+4. Professional Elective II
+5. Open Elective I
+6. Cyber Security Lab
+7. Database Management Systems Lab
+8. AWS Cloud Practitioner / Full Stack Web Development
+9. Other subjects to be verified from the official CSC structure.
+
+SEMESTER 6
+1. Malware Analysis
+2. Cryptography and Network Security
+3. Digital Forensics
+4. Professional Elective III – Cloud Security
+5. Open Electives
+6. Other labs and subjects to be verified from the official CSC structure.
+
+SEMESTER 7
+1. Advanced Cyber Security subjects – verify from official CSC course structure.
+2. Professional Electives
+3. Open Elective
+4. Labs and internship evaluation – verify from official CSC course structure.
+
+SEMESTER 8
+1. Full Semester Internship and Project Work
+
+==================================================
+END OF CSC
+==================================================
+
+==================================================
+DEPARTMENT: CSO
+BRANCH: COMPUTER SCIENCE AND ENGINEERING (IoT)
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Applied Chemistry
+3. Linear Algebra and Calculus
+4. Basic Electrical and Electronics Engineering
+5. Introduction to Programming
+6. Computer Programming Lab
+7. Applied Chemistry Lab
+8. Electrical and Electronics Engineering Workshop
+9. IT Workshop
+10. NSS / NCC / Scouts and Guides / Community Service
+
+SEMESTER 2
+Subjects: Refer to the official CSO AR23 semester structure.
+
+SEMESTER 3
+1. Discrete Mathematics and Graph Theory
+2. Universal Human Values – Understanding Harmony
+3. Digital Logic and Computer Organization
+4. Software Engineering
+5. Object-Oriented Programming Through Java
+6. Digital Logic Design Lab
+7. Software Engineering Lab
+8. Object-Oriented Programming Through Java Lab
+9. Python Programming
+
+SEMESTER 4
+1. Managerial Economics and Financial Accountancy
+2. Probability and Statistics
+3. Computer Organization
+4. Automata and Compiler Design
+5. Microprocessors and Microcontrollers
+6. Compiler Design Lab
+7. Computer Networks Lab
+8. Applications of Python – NumPy and Pandas
+9. Design Thinking and Innovation
+10. Environmental Science
+
+SEMESTER 5
+Subjects: Refer to the official CSO AR23 semester structure.
+
+SEMESTER 6
+Subjects: Refer to the official CSO AR23 semester structure.
+
+SEMESTER 7
+Subjects: Refer to the official CSO AR23 semester structure.
+
+SEMESTER 8
+Subjects: Refer to the official CSO AR23 semester structure.
+
+==================================================
+END OF CSO
+==================================================
+
+==================================================
+DEPARTMENT: ECE
+BRANCH: ELECTRONICS AND COMMUNICATION ENGINEERING
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Applied Chemistry
+3. Linear Algebra and Calculus
+4. Basic Electrical and Electronics Engineering
+5. Engineering Graphics
+6. Communicative English Lab
+7. Applied Chemistry Lab
+8. Electrical and Electronics Engineering Workshop
+9. IT Workshop
+10. NSS / NCC / Scouts and Guides / Community Service
+
+SEMESTER 2
+1. Differential Equations and Vector Calculus
+2. Engineering Physics
+3. Network Analysis
+4. Basic Civil and Mechanical Engineering
+5. Introduction to Programming
+6. Engineering Physics Lab
+7. Computer Programming Lab
+8. Engineering Workshop
+9. Network Analysis and Simulation Lab
+10. Health and Wellness, Yoga and Sports
+
+SEMESTER 3
+1. Numerical and Transform Techniques
+2. Universal Human Values – Understanding Harmony
+3. Probability Theory and Stochastic Processes
+4. Electronic Devices and Circuits
+5. Digital Circuits Design
+6. Electronic Devices and Circuits Lab
+7. Digital Circuits Design Lab
+8. MATLAB / Python for Engineers
+9. Environmental Science
+10. Yoga
+
+SEMESTER 4
+1. Managerial Economics and Financial Analysis
+2. Electromagnetic Waves and Transmission Lines
+3. Analog Electronic Circuits
+4. Signals and Systems
+5. Control Systems
+6. Analog Electronic Circuits Lab
+7. Signals and Systems Lab
+8. PCB Designing
+9. Design Thinking and Innovation
+
+SEMESTER 5
+1. Analog and Digital Communications
+2. Analog and Digital IC Applications
+3. Professional Elective I
+   - Antennas and Wave Propagation
+   - Bio-Medical Electronics
+   - Telemetry Systems
+4. Professional Elective II
+5. Open Elective II
+6. Open Elective III
+7. Microprocessors and Microcontrollers Lab
+8. Digital Signal Processing Lab
+9. VLSI Design Lab
+10. EM Modelling and Simulation
+11. Technical Paper Writing and IPR
+
+SEMESTER 6
+1. Digital Image Processing
+2. Microwave Engineering
+3. Management Elective
+   - Management Science
+   - Human Resource Management
+   - Industrial Engineering and Management
+   - Business Environment
+4. Professional Elective IV
+   - Fiber Optic Communications
+   - Satellite Communications
+   - Speech and Audio Signal Processing
+5. Professional Elective V
+   - Cellular and Mobile Communications
+   - Radar Systems
+   - Embedded Systems
+6. Open Elective IV
+7. Digital Image Processing Lab
+8. Microwave Engineering Lab
+9. Modern VLSI Design
+10. Constitution of India
+11. Evaluation of Industry Internship
+
+SEMESTER 7
+1. Full semester internship and project preparation
+   - Refer to the official semester structure for detailed requirements.
+
+SEMESTER 8
+1. Full Semester Internship and Project Work
+
+==================================================
+END OF ECE
+==================================================
+
+==================================================
+DEPARTMENT: ECE
+BRANCH: ELECTRONICS AND COMMUNICATION ENGINEERING
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Applied Chemistry
+3. Linear Algebra and Calculus
+4. Basic Electrical and Electronics Engineering
+5. Engineering Graphics
+6. Communicative English Lab
+7. Applied Chemistry Lab
+8. Electrical and Electronics Engineering Workshop
+9. IT Workshop
+10. NSS / NCC / Scouts and Guides / Community Service
+
+SEMESTER 2
+1. Differential Equations and Vector Calculus
+2. Engineering Physics
+3. Network Analysis
+4. Basic Civil and Mechanical Engineering
+5. Introduction to Programming
+6. Engineering Physics Lab
+7. Computer Programming Lab
+8. Engineering Workshop
+9. Network Analysis and Simulation Lab
+10. Health and Wellness, Yoga and Sports
+
+SEMESTER 3
+1. Numerical and Transform Techniques
+2. Universal Human Values – Understanding Harmony
+3. Probability Theory and Stochastic Processes
+4. Electronic Devices and Circuits
+5. Digital Circuits Design
+6. Electronic Devices and Circuits Lab
+7. Digital Circuits Design Lab
+8. MATLAB / Python for Engineers
+9. Environmental Science
+10. Yoga
+
+SEMESTER 4
+1. Managerial Economics and Financial Analysis
+2. Electromagnetic Waves and Transmission Lines
+3. Analog Electronic Circuits
+4. Signals and Systems
+5. Control Systems
+6. Analog Electronic Circuits Lab
+7. Signals and Systems Lab
+8. PCB Designing
+9. Design Thinking and Innovation
+
+SEMESTER 5
+1. Analog and Digital Communications
+2. Analog and Digital IC Applications
+3. Professional Elective I
+   - Antennas and Wave Propagation
+   - Bio-Medical Electronics
+   - Telemetry Systems
+4. Professional Elective II
+5. Open Elective II
+6. Open Elective III
+7. Microprocessors and Microcontrollers Lab
+8. Digital Signal Processing Lab
+9. VLSI Design Lab
+10. EM Modelling and Simulation
+11. Technical Paper Writing and IPR
+
+SEMESTER 6
+1. Digital Image Processing
+2. Microwave Engineering
+3. Management Elective
+   - Management Science
+   - Human Resource Management
+   - Industrial Engineering and Management
+   - Business Environment
+4. Professional Elective IV
+   - Fiber Optic Communications
+   - Satellite Communications
+   - Speech and Audio Signal Processing
+5. Professional Elective V
+   - Cellular and Mobile Communications
+   - Radar Systems
+   - Embedded Systems
+6. Open Elective IV
+7. Digital Image Processing Lab
+8. Microwave Engineering Lab
+9. Modern VLSI Design
+10. Constitution of India
+11. Evaluation of Industry Internship
+
+SEMESTER 7
+1. Full semester internship and project preparation
+   - Refer to the official semester structure for detailed requirements.
+
+SEMESTER 8
+1. Full Semester Internship and Project Work
+
+==================================================
+END OF ECE
+==================================================
+
+==================================================
+DEPARTMENT: EEE
+BRANCH: ELECTRICAL AND ELECTRONICS ENGINEERING
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Applied Chemistry
+3. Linear Algebra and Calculus
+4. Basic Electrical and Electronics Engineering
+5. Engineering Graphics
+6. Communicative English Lab
+7. Engineering Chemistry Lab
+8. Electrical and Electronics Engineering Workshop
+9. IT Workshop
+10. NSS / NCC / Scouts and Guides / Community Service
+
+SEMESTER 2
+1. Differential Equations and Vector Calculus
+2. Engineering Physics
+3. Electrical Circuit Analysis – I
+4. Basic Civil and Mechanical Engineering
+5. Introduction to Programming
+6. Engineering Physics Lab
+7. Computer Programming Lab
+8. Engineering Workshop
+9. Electrical Circuit Analysis Lab
+10. Health and Wellness, Yoga and Sports
+
+SEMESTER 3
+1. Electrical Circuit Analysis – II
+2. Electrical Machines – I
+3. Electromagnetic Fields
+4. Analog Electronics
+5. Digital Electronics
+6. Electrical Machines Lab
+7. Analog Electronics Lab
+8. Digital Electronics Lab
+9. Python Programming
+10. Environmental Science
+
+SEMESTER 4
+1. Managerial Economics and Financial Accountancy
+2. Power Systems – I
+3. Electrical Machines – II
+4. Control Systems
+5. Power Electronics
+6. Electrical Machines Lab
+7. Control Systems Lab
+8. Power Electronics Lab
+9. Design Thinking and Innovation
+
+SEMESTER 5
+1. Power Electronics
+2. Digital Circuits
+3. Power Systems – II
+4. Open Elective – I
+   - Signals and Systems
+   - Computer Architecture and Organization
+   - Communication Systems
+5. Professional Core Elective – I
+   - Renewable Energy Sources
+   - Electrical Machine Design
+   - Intelligent Control Systems
+6. Power Electronics Lab
+7. Analog and Digital Circuits Lab
+8. Soft Skills and Corporate Readiness Lab
+9. Tinkering Lab
+10. Evaluation of Community Service Project Internship
+11. Technical Paper Writing and IPR
+
+SEMESTER 6
+1. Electrical Measurements and Instrumentation
+2. Microprocessors and Microcontrollers
+3. Power System Analysis
+4. Professional Core Elective – II
+   - Switchgear and Protection
+   - Advanced Control Systems
+   - Renewable and Distributed Energy Technologies
+5. Professional Core Elective – III
+   - Electric Drives
+   - Digital Signal Processing
+   - High Voltage Engineering
+6. Open Elective – II
+   - Fundamentals of Electric Vehicles
+   - Electrical Wiring Estimation and Costing
+   - Utilization of Electrical Energy
+7. Electrical Measurements and Instrumentation Lab
+8. Microprocessors and Microcontrollers Lab
+9. Mandatory Industry Internship
+
+SEMESTER 7
+1. Power System Operation and Control
+2. Energy Management and Auditing
+3. Professional Elective – IV: Design of PV Systems
+4. Professional Elective – V: Electric Vehicles
+5. Open Elective – III: Basics of VLSI Design
+6. Other subjects and labs – refer to the official EEE course structure.
+
+SEMESTER 8
+1. Full Semester Internship and Project Work
+
+==================================================
+END OF EEE
+==================================================
+
+==================================================
+DEPARTMENT: ME
+BRANCH: MECHANICAL ENGINEERING
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Engineering Physics
+3. Linear Algebra and Calculus
+4. Basic Civil and Mechanical Engineering
+5. Engineering Graphics
+6. Communicative English Lab
+7. Engineering Physics Lab
+8. Engineering Workshop
+9. IT Workshop
+10. Health and Wellness, Yoga and Sports
+
+SEMESTER 2
+1. Differential Equations and Vector Calculus
+2. Engineering Chemistry
+3. Engineering Mechanics
+4. Basic Electrical and Electronics Engineering
+5. Introduction to Programming
+6. Engineering Chemistry Lab
+7. Computer Programming Lab
+8. Electrical and Electronics Engineering Workshop
+9. Engineering Mechanics and Building Practices Lab
+10. NSS / NCC / Scouts and Guides / Community Service
+
+SEMESTER 3
+1. Numerical and Transformation Techniques
+2. Universal Human Values – Understanding Harmony
+3. Material Science and Metallurgy
+4. Mechanics of Solids
+5. Thermodynamics
+6. Mechanics of Solids and Materials Science Lab
+7. Machine Drawing
+8. Python Programming Lab
+9. Computer Aided Drafting and Modeling Lab (AutoCAD)
+10. Environmental Science
+11. Yoga
+
+SEMESTER 4
+1. Managerial Economics and Financial Accountancy
+2. Complex Variables and Statistical Methods
+3. Manufacturing Processes
+4. Fluid Mechanics and Hydraulic Machines
+5. Thermal Engineering
+6. Fluid Mechanics and Hydraulic Machines Lab
+7. Manufacturing Processes Lab
+8. Design and Analysis Lab
+9. Design Thinking and Innovation Lab
+
+SEMESTER 5
+1. Machine Tools and Metrology
+2. Design of Machine Members – I
+
+PROFESSIONAL ELECTIVE I
+1. Conventional and Futuristic Vehicle Technology
+2. Industry 4.0
+3. Steam and Gas Power Systems
+
+PROFESSIONAL ELECTIVE II
+1. Finite Element Methods
+2. Design for Manufacturing
+3. Renewable Energy Technologies
+4. Sensors and Instrumentation
+
+PROFESSIONAL ELECTIVE III
+1. Energy Storage Technologies
+2. Industrial Hydraulics and Pneumatics
+3. Refrigeration and Air-Conditioning
+4. Mechanical Vibrations
+
+OPEN ELECTIVE III
+1. Micro Electro Mechanical Systems
+2. Mechatronics
+3. Advanced Materials
+4. Product Design and Development
+
+LABORATORY AND OTHER COURSES
+1. Heat Transfer Lab
+2. Theory of Machines Lab
+3. Employability and Corporate Readiness Skills
+4. Technical Paper Writing and IPR
+5. Mandatory Industry Internship (8 weeks)
+
+SEMESTER 6
+Subjects not yet published on the official course-structure page.
+Verify with the department.
+
+SEMESTER 7
+Subjects not yet published on the official course-structure page.
+Verify with the department.
+
+SEMESTER 8
+1. Full Semester Internship and Project Work
+
+==================================================
+END OF ME
+==================================================
+
+==================================================
+DEPARTMENT: CE
+BRANCH: CIVIL ENGINEERING
+REGULATION: AR23
+==================================================
+
+SEMESTER 1
+1. Communicative English
+2. Engineering Physics
+3. Linear Algebra and Calculus
+4. Basic Civil and Mechanical Engineering
+5. Engineering Graphics
+6. Communicative English Lab
+7. Engineering Physics Lab
+8. Engineering Workshop
+9. IT Workshop
+10. Health and Wellness, Yoga and Sports
+
+SEMESTER 2
+1. Differential Equations and Vector Calculus
+2. Engineering Chemistry
+3. Engineering Mechanics
+4. Basic Electrical and Electronics Engineering
+5. Introduction to Programming
+6. Engineering Chemistry Lab
+7. Computer Programming Lab
+8. Electrical and Electronics Engineering Workshop
+9. Engineering Mechanics and Building Practices Lab
+10. NSS / NCC / Scouts and Guides / Community Service
+
+SEMESTER 3
+1. Numerical and Statistical Methods
+2. Universal Human Values
+3. Surveying and Geomatics
+4. Strength of Materials
+5. Fluid Mechanics
+6. Surveying Lab
+7. Strength of Materials Lab
+8. Engineering Geology Lab
+9. Building Planning and Drawing
+10. Environmental Science
+11. Yoga
+
+SEMESTER 4
+1. Managerial Economics and Financial Accountancy
+2. Building Materials and Concrete Technology
+3. Hydraulics and Hydraulic Machines
+4. Transportation Engineering
+5. Structural Analysis
+6. Concrete Technology Lab
+7. Fluid Mechanics and Hydraulic Machines Lab
+8. Transportation Engineering Lab
+9. Digital Surveying Lab
+10. Design Thinking and Innovation
+
+SEMESTER 5
+1. Design of Steel Structures
+2. Engineering Hydrology
+3. Geotechnical Engineering
+
+PROFESSIONAL ELECTIVE II
+1. Air Pollution and Solid Waste Management
+2. Earthquake Resistant Design
+3. Pavement Analysis and Design
+4. Green Buildings
+
+PROFESSIONAL ELECTIVE III
+1. Pre-stressed Concrete
+2. Traffic Engineering
+3. Environmental Impact Assessment and Management
+4. Bridge Engineering
+
+OPEN ELECTIVE III
+1. Fundamentals of Building Planning
+2. Water Supply and Sanitary Engineering
+
+LABORATORY AND OTHER COURSES
+1. Geotechnical Engineering Lab
+2. RCC Lab – Detailing and Drawing of Reinforced Concrete Structures
+3. Automated Building Drawing
+4. Technical Paper Writing and IPR
+5. Mandatory Industry Internship – 8 weeks
+
+SEMESTER 6
+1. Estimation, Specification and Contracts
+2. Irrigation Engineering
+3. Construction Technology and Management
+
+PROFESSIONAL ELECTIVE IV
+1. Ground Improvement Techniques
+2. Advanced Transportation Engineering
+3. Groundwater Development
+4. Finite Element Method
+
+PROFESSIONAL ELECTIVE V
+1. Repairs and Rehabilitation of Structures
+2. Industrial Waste Management
+3. Advanced Foundation Engineering
+4. Watershed Management
+
+OPEN ELECTIVE IV
+1. Fundamentals of Transportation Engineering
+2. Water Resources Management
+
+LABORATORY AND OTHER COURSES
+1. Construction Practice Lab
+2. Structural Analysis and Design Lab
+3. Computer Applications in Civil Engineering / Design and Drawing of Irrigation Structures
+4. Constitution of India
+5. Ayurveda and Naturopathy
+6. Evaluation of Industry Internship
+
+SEMESTER 7
+1. Refer to the official CE AR23 course structure for the semester's remaining requirements.
+
+SEMESTER 8
+1. Project Work, Seminar and Internship in Industry
+
+==================================================
+END OF CE
+==================================================
